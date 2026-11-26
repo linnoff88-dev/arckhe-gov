@@ -1,6 +1,6 @@
 # 00 · Termo de patrocínio
 
-Uma página. Sem ele, a formação não vira implementação.
+Uma página. Sem ele, a formaçêo nêo vira implementaçêo.
 
 ```
 Município: ______________________   Data: ___/___/______
@@ -15,13 +15,13 @@ Secretarias participantes (até 3 no primeiro ciclo):
 3. ____________________  responsável: ____________________
 
 Tempo autorizado por servidor participante: ____ horas por semana
-Dias dos encontros mensais liberados: [ ] sim  [ ] não
+Dias dos encontros mensais liberados: [ ] sim  [ ] nêo
 
 Compromissos da liderança:
-[ ] Indicar os dois projetos (um interno, um ao cidadão) até o fim do mês 1
-[ ] Garantir acesso aos sistemas necessários, com autorização formal
-[ ] Encaminhar as soluções para validação jurídica e de segurança
-[ ] Nomear mantenedor de cada solução antes da entrega
+[ ] Indicar os dois projetos (um interno, um ao cidadêo) até o fim do mês 1
+[ ] Garantir acesso aos sistemas necessários, com autorizaçêo formal
+[ ] Encaminhar as soluções para validaçêo jurídica e de segurança
+[ ] Nomear mantenedor de cada soluçêo antes da entrega
 
 Assinaturas: ____________________   ____________________
 ```
