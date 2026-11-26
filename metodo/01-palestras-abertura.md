@@ -11,7 +11,7 @@ Antes das etapas práticas, duas palestras independentes, de preferência no lan
 |---|---|---|
 | 60 min | O município na era da IA | Oportunidades, limites e exemplos de sistemas simples de alto impacto |
 | 60 min | Como transformar a gestêo | Priorizar problemas, simplificar processos, governança, proteçêo de dados, papel dos gestores |
-| 60 min | O método INEMA GOV | Entregas dos meses 1, 2 e 3; exemplos de projetos internos e para o cidadêo; papel das equipes |
+| 60 min | O método ARCKHÉ GOV | Entregas dos meses 1, 2 e 3; exemplos de projetos internos e para o cidadêo; papel das equipes |
 | 60 min | Mobilizaçêo | Debate, escolha preliminar de áreas, responsáveis, tempo autorizado para os servidores, próximos passos |
 
 **Saída esperada:** apoio formal da liderança, responsáveis designados, seleçêo preliminar de problemas e equipes.

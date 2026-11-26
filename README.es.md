@@ -1,17 +1,17 @@
-# INEMA GOV 2027 — formación y método para gobiernos municipales
+# ARCKHÉ GOV 2027 — formación y método para gobiernos municipales
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![INEMA GOV 2027](guia/assets/banner-es.jpg)](https://inematds.github.io/inema-gov/guia/es/)
+[![ARCKHÉ GOV 2027](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 ## Qué es
 
-INEMA GOV es un programa de formación aplicada para gobiernos municipales. Gestores, servidores públicos y el equipo de TI aprenden a mapear procesos reales, simplificar la rutina y construir soluciones digitales pequeñas, usando inteligencia artificial con seguridad. En tres meses salen dos soluciones probadas: una para el trabajo interno y otra para el ciudadano. Aquí están el método, las rutas con cursos abiertos de INEMA, las plantillas para completar y el plan de los pilotos.
+ARCKHÉ GOV es un programa de formación aplicada para gobiernos municipales. Gestores, servidores públicos y el equipo de TI aprenden a mapear procesos reales, simplificar la rutina y construir soluciones digitales pequeñas, usando inteligencia artificial con seguridad. En tres meses salen dos soluciones probadas: una para el trabajo interno y otra para el ciudadano. Aquí están el método, las rutas con cursos abiertos de ARCKHÉ, las plantillas para completar y el plan de los pilotos.
 
 ## 📖 Guía
 
-Landing + camino completo: **https://inematds.github.io/inema-gov/guia/es/**
-Área en INEMA Eventos: **https://eventos.inema.pro/inema-gov/es/**
+Landing + camino completo: **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Área en ARCKHÉ Eventos: **https://eventos.ARCKHÉ.pro/ARCKHÉ-gov/es/**
 
 ## El camino
 
@@ -29,7 +29,7 @@ Los documentos de las carpetas están en portugués.
 
 | Carpeta | Contenido |
 |---|---|
-| [`metodo/`](metodo/README.md) | Método, públicos, charlas, programas de 3 y 12 meses, [10 rutas con los cursos INEMA](metodo/04-trilhas-e-cursos.md), laboratorios, gobernanza e indicadores |
+| [`metodo/`](metodo/README.md) | Método, públicos, charlas, programas de 3 y 12 meses, [10 rutas con los cursos ARCKHÉ](metodo/04-trilhas-e-cursos.md), laboratorios, gobernanza e indicadores |
 | [`kit/`](kit/README.md) | 8 plantillas: patrocinio, diagnóstico, ficha de proceso, selección, aceptación, LGPD (ley brasileña de protección de datos), continuidad, biblioteca |
 | [`pilotos/`](pilotos/README.md) | Plan de los pilotos P1–P10, por fase y por solución (por montar) |
 | [`guia/`](guia/) | La página publicada (PT, EN, ES) |
@@ -40,4 +40,4 @@ Metas para planificar, no garantías. Sin sistemas completos ni integraciones co
 
 ---
 
-Hecho por [INEMA.CLUB](https://inema.club) · contenido abierto.
+Hecho por [ARCKHÉ AI](https://ARCKHÉ AI) · contenido abierto.

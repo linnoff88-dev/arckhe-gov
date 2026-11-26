@@ -1,4 +1,4 @@
-# Método INEMA GOV
+# Método ARCKHÉ GOV
 
 **Uma frase:** a prefeitura nêo precisa começar comprando mais software; precisa aprender a transformar o que já faz, com as próprias equipes.
 
@@ -39,7 +39,7 @@ Princípio: **nêo capacitar só a TI.** Quem atende o cidadêo conhece o proble
 - [Abertura: duas palestras de 4 horas](01-palestras-abertura.md)
 - [Programa de 3 meses: três meses, três entregas](02-programa-3-meses.md)
 - [Programa de 12 meses: do 4º ao 12º mês](03-programa-12-meses.md)
-- [As 10 trilhas e os cursos INEMA que já cobrem cada uma](04-trilhas-e-cursos.md)
+- [As 10 trilhas e os cursos ARCKHÉ que já cobrem cada uma](04-trilhas-e-cursos.md)
 - [Laboratórios por secretaria](05-laboratorios-secretarias.md)
 - [Governança, contrataçêo e salvaguardas](06-governanca-salvaguardas.md)
 - [Indicadores](07-indicadores.md)
