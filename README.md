@@ -38,4 +38,4 @@ Metas para planejar, não garantias. Sem sistemas completos nem integrações co
 
 ---
 
-Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inema-gov) · conteúdo aberto.
+Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inema-gov/guia/index.html) · conteúdo aberto.
