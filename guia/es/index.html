@@ -1,32 +1,33 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARCKHÉ GOV 2027 — formación y método para gobiernos municipales</title>
 <meta name="description" content="ARCKHÉ GOV 2027: el gobierno municipal forma a su propio equipo y, en 90 días, entrega una solución interna y otra para el ciudadano. Dos charlas, tres meses, diez rutas con cursos abiertos y un kit de plantillas.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/assets/../capa/capa.png">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light .btn{background:#FACC15}
+  body.light .btn{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -51,7 +52,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:900px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -80,13 +81,13 @@
   .card li{margin:.25em 0}
   .card .gap{display:block;margin-top:.7em;font-size:.86rem;color:var(--txt);border-left:3px solid var(--amb);padding-left:.6em}
   .num{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:8px;background:rgba(250,204,21,.14);color:var(--amb);font-family:Sora;font-weight:800;font-size:.9rem;margin-bottom:.7em}
-  body.light .num{background:#FEF9C3}
+  body.light .num{background:#6C67BD}
   .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 28px}
   .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
   .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.05rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.05rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .step ul{margin:.3em 0 0;padding-left:1.1em;color:var(--mut)}
@@ -139,7 +140,7 @@
         <a class="btn ghost" href="#trilhas">Ver la formación</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="ARCKHÉ GOV 2027 — el municipio que aprende: formación y método para gobiernos municipales"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="ARCKHÉ GOV 2027 — el municipio que aprende: formación y método para gobiernos municipales"></figure>
   </div>
 </header>
 
@@ -152,7 +153,7 @@
   <span class="chip">Qué es</span>
   <h2>No es vender cursos ni sistemas. Es dejar la capacidad dentro del gobierno municipal.</h2>
   <p class="sub">Tu municipio no necesita empezar comprando más software. Necesita aprender a transformar lo que ya hace.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Dos charlas de apertura, mes 1 aprender, mes 2 solución interna, mes 3 solución para el ciudadano, 10 rutas de formación y kit de plantillas" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Dos charlas de apertura, mes 1 aprender, mes 2 solución interna, mes 3 solución para el ciudadano, 10 rutas de formación y kit de plantillas" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🎓 Formación aplicada</h3><p>Cada secretaría lleva procesos reales a los talleres. La clase ocurre sobre el trabajo de verdad, no sobre un ejemplo inventado.</p></div>
     <div class="card"><h3>🛠️ Dos entregas en 90 días</h3><p>Una solución interna (mes 2) y una solución para el ciudadano (mes 3), pequeñas, probadas y con responsable definido.</p></div>
@@ -251,50 +252,50 @@
   <p class="sub">El corazón son las rutas 3 y 4: mapear y mejorar procesos. Donde aún no existe un curso para el sector público, dice "brecha": ahí entran los cursos nuevos y los pilotos.</p>
   <div class="grid g2">
     <div class="card"><h3>1 · IA en el servicio público</h3><p>Fundamentos, aplicaciones y límites. Todos los públicos.</p><ul>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Del chat al agente · visión general</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Agente bajo control v6.2</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/guia/es/">Alfabetización en IA en EE. UU.: qué hace el gobierno</a></li></ul>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Del chat al agente · visión general</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Agente bajo control v6.2</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/es/">Alfabetización en IA en EE. UU.: qué hace el gobierno</a></li></ul>
       <span class="gap">Brecha: ejemplos y límites del municipio brasileño.</span></div>
     <div class="card"><h3>2 · Gestión de la transformación</h3><p>Liderazgo, prioridades e indicadores.</p><ul>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Gestión de IA 2027 · Base</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Gestión de IA 2027 · Personas</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Segunda Opinión — IA para gestores</a></li></ul>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Gestión de IA 2027 · Base</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Gestión de IA 2027 · Personas</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Segunda Opinión — IA para gestores</a></li></ul>
       <span class="gap">Brecha: la charla A en formato de clase.</span></div>
     <div class="card"><h3>3 · Mapeo de procesos</h3><p>Entrevistas, flujos, cuellos de botella y reglas.</p><ul>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Gestión de IA 2027 · Procesos</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Arquitecto de Trabajo con IA</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/guia/es/">Gestoria — laboratorio de procesos</a></li></ul></div>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Gestión de IA 2027 · Procesos</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Arquitecto de Trabajo con IA</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/es/">Gestoria — laboratorio de procesos</a></li></ul></div>
     <div class="card"><h3>4 · Rediseño del trabajo</h3><p>Simplificar, estandarizar y eliminar etapas.</p><ul>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Crea tu método</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Gestión de IA 2027 · Procesos</a></li></ul>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Crea tu método</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Gestión de IA 2027 · Procesos</a></li></ul>
       <span class="gap">Brecha: casos municipales de rediseño — salen de los pilotos.</span></div>
     <div class="card"><h3>5 · IA en la rutina administrativa</h3><p>Documentos, investigaciones, hojas de cálculo e informes.</p><ul>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">OSWork v6.2</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Del chat al agente · terminal</a></li></ul>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">OSWork v6.2</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Del chat al agente · terminal</a></li></ul>
       <span class="gap">Brecha: la misma rutina solo en el navegador, sin terminal.</span></div>
     <div class="card"><h3>6 · Automatización y agentes</h3><p>Rutinas, supervisión e integraciones.</p><ul>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Gestión de IA 2027 · Agentes</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Gestión de Agentes — los 7 principios</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Del chat al agente · colas</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/guia/es/">criaagentes — un agente de atención que nunca inventa</a></li></ul></div>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Gestión de IA 2027 · Agentes</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Gestión de Agentes — los 7 principios</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Del chat al agente · colas</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/es/">criaagentes — un agente de atención que nunca inventa</a></li></ul></div>
     <div class="card"><h3>7 · Creación rápida de sistemas</h3><p>Prototipos y pruebas.</p><ul>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Vibe Coding en la Práctica</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">OSWork Quick — de la terminal a la página en línea</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/guia/es/">agentic-app — aprobación y política probada</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">San Martín — rediseño de sitio municipal</a></li></ul></div>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Vibe Coding en la Práctica</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">OSWork Quick — de la terminal a la página en línea</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/es/">agentic-app — aprobación y política probada</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">San Martín — rediseño de sitio municipal</a></li></ul></div>
     <div class="card"><h3>8 · Sistemas y datos existentes</h3><p>ERP, APIs, interoperabilidad y padrones.</p><ul>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Fundamentos de Bases de Datos</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-engdadosai">Ingeniería de Datos con IA</a> (en portugués)</li></ul>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Fundamentos de Bases de Datos</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-engdadosai">Ingeniería de Datos con IA</a> (en portugués)</li></ul>
       <span class="gap">Brecha principal: integración con los sistemas que el municipio ya usa.</span></div>
     <div class="card"><h3>9 · Seguridad y gobernanza</h3><p>LGPD (ley brasileña de protección de datos), auditoría, accesos y riesgos.</p><ul>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">Gestión de IA 2027 · Gobernar, medir y evolucionar</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">LOOP-R Ingeniería 4 · Seguridad</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/guia/es/">Tríada Letal — checklist de filtración</a></li></ul>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">Gestión de IA 2027 · Gobernar, medir y evolucionar</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">LOOP-R Ingeniería 4 · Seguridad</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/es/">Tríada Letal — checklist de filtración</a></li></ul>
       <span class="gap">Brecha: LGPD y Ley 14.133/2021 (contrataciones públicas) en la práctica del municipio.</span></div>
     <div class="card"><h3>10 · Mejora continua</h3><p>Indicadores, evaluación y LOOP-R.</p><ul>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">LOOP-R Ingeniería 0 · Base</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">IA Cultivada</a></li>
-      <li><a href="https://linnoff88-dev.github.io/arckhe-/es/">RSI v6.2 — ciclos de mejora</a></li></ul></div>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">LOOP-R Ingeniería 0 · Base</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">IA Cultivada</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/es/">RSI v6.2 — ciclos de mejora</a></li></ul></div>
   </div>
 </div></section>
 
