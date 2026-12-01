@@ -1,8 +1,8 @@
 ï»¿# ARCKHÉ GOV 2027 ê¢â¬â formaêÂ§êÂ£o e mêÂ©todo para prefeituras
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -49,6 +49,6 @@ Feito pelo [ARCKHÉ AI](https://ARCKHÉ AI) êÂ· conteêÂºdo aberto.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
