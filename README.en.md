@@ -11,7 +11,7 @@ ARCKHÉ GOV is an applied training program for city halls. Managers, civil serva
 ## 📖 Guide
 
 Landing + full path: **https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/en/**
-Area on ARCKHÉ Eventos: **https://eventos.ARCKHÉ.pro/ARCKHÉ-gov/en/**
+Area on ARCKHÉ Eventos: **https://eventos.ARCKHÉ AI/ARCKHÉ-gov/en/**
 
 ## The path
 

@@ -11,7 +11,7 @@ ARCKHÉ GOV es un programa de formación aplicada para gobiernos municipales. Ge
 ## 📖 Guía
 
 Landing + camino completo: **https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/es/**
-Área en ARCKHÉ Eventos: **https://eventos.ARCKHÉ.pro/ARCKHÉ-gov/es/**
+Área en ARCKHÉ Eventos: **https://eventos.ARCKHÉ AI/ARCKHÉ-gov/es/**
 
 ## El camino
 
