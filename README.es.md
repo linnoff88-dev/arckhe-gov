@@ -40,4 +40,4 @@ Metas para planificar, no garantías. Sin sistemas completos ni integraciones co
 
 ---
 
-Hecho por [ARCKHÉ AI](https://ARCKHÉ AI) · contenido abierto.
+Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · contenido abierto.

@@ -40,4 +40,4 @@ Goals for planning, not guarantees. No complete systems or complex integrations 
 
 ---
 
-Made by [ARCKHÉ AI](https://ARCKHÉ AI) · open content.
+Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · open content.
