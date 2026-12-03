@@ -22,7 +22,7 @@ Inclui a abertura e as três entregas dos primeiros 3 meses. Depois:
 
 ## Depois de 3 meses, para quem fez só o programa curto
 
-Opções: comunidade ARCKHÉ PRO ou mentoria de continuidade, com escopo próprio.
+Opções: comunidade ARCKHÉ AI ou mentoria de continuidade, com escopo próprio.
 
 ## Delimitaçêo
 
