@@ -1,13 +1,13 @@
 # 05 · Checklist LGPD e segurança
 
-Antes de testar com dados reais e antes de publicar. Nêo substitui a análise da assessoria jurídica e do encarregado de dados.
+Antes de testar com dados reais e antes de publicar. Não substitui a análise da assessoria jurídica e do encarregado de dados.
 
 ## Dados
 
-- [ ] Sabemos quais dados pessoais a soluçêo usa e por quê (finalidade).
+- [ ] Sabemos quais dados pessoais a solução usa e por quê (finalidade).
 - [ ] Há base legal identificada para cada uso.
 - [ ] Usamos só os dados necessários (nada "por via das dúvidas").
-- [ ] Nenhum dado pessoal real vai para ferramenta de IA externa sem autorizaçêo, base legal e controles.
+- [ ] Nenhum dado pessoal real vai para ferramenta de IA externa sem autorização, base legal e controles.
 - [ ] Os testes usaram dados fictícios ou anonimizados.
 - [ ] Sabemos onde os dados ficam guardados e por quanto tempo.
 
@@ -15,18 +15,18 @@ Antes de testar com dados reais e antes de publicar. Nêo substitui a análise d
 
 - [ ] Cada pessoa entra com o próprio usuário.
 - [ ] Cada perfil vê só o que precisa.
-- [ ] Senhas e chaves nêo estêo escritas no código nem em documentos compartilhados.
+- [ ] Senhas e chaves não estão escritas no código nem em documentos compartilhados.
 - [ ] Há registro de quem fez o quê (trilha de auditoria).
 
-## Decisêo e supervisêo
+## Decisão e supervisão
 
-- [ ] A soluçêo nêo decide sozinha sobre direitos, benefícios, saúde, tributos ou sanções.
+- [ ] A solução não decide sozinha sobre direitos, benefícios, saúde, tributos ou sanções.
 - [ ] Onde a IA sugere algo, uma pessoa aprova.
-- [ ] O cidadêo sabe com quem falar quando algo dá errado.
+- [ ] O cidadão sabe com quem falar quando algo dá errado.
 
-## Publicaçêo ao cidadêo
+## Publicação ao cidadão
 
-- [ ] Linguagem simples, testada com quem nêo é da prefeitura.
+- [ ] Linguagem simples, testada com quem não é da prefeitura.
 - [ ] Acessibilidade verificada (leitor de tela, contraste, celular).
 - [ ] Aviso de privacidade publicado.
 - [ ] Canal de suporte definido e funcionando.

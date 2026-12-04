@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![ARCKHÉ GOV 2027](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/en/)
+[![ARCKHÉ GOV 2027](https://linnoff88-dev.github.io/arckhe-gov/guia/)](https://linnoff88-dev.github.io/arckhe-gov/guia/en/)
 
 ## What it is
 
@@ -10,7 +10,7 @@ ARCKHÉ GOV is an applied training program for city halls. Managers, civil serva
 
 ## 📖 Guide
 
-Landing + full path: **https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/en/**
+Landing + full path: **https://linnoff88-dev.github.io/arckhe-gov/guia/en/**
 Area on ARCKHÉ Eventos: **https://eventos.ARCKHÉ AI/ARCKHÉ-gov/en/**
 
 ## The path

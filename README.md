@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![ARCKHÉ AI GOV 2027](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-gov/guia/)
+[![ARCKHÉ AI GOV 2027](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gov/guia/)
 
 ## O que é
 
@@ -10,8 +10,8 @@ O ARCKHÉ AI GOV é um programa de formação aplicada para prefeituras. Gestore
 
 ## 📖 Guia
 
-Landing + caminho completo: **https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-gov/guia/**
-Área no ARCKHÉ AI Eventos: **https://linnoff88-dev.github.io/arckhe-inema-gov/arckhe-gov/**
+Landing + caminho completo: **https://linnoff88-dev.github.io/arckhe-gov/guia/**
+Área no ARCKHÉ AI Eventos: **https://linnoff88-dev.github.io/arckhe-gov/arckhe-gov/**
 
 ## O caminho
 
@@ -38,4 +38,4 @@ Metas para planejar, não garantias. Sem sistemas completos nem integrações co
 
 ---
 
-Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inema-gov/guia/index.html) · conteúdo aberto.
+Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-gov/guia/index.html) · conteúdo aberto.

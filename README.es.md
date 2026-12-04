@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![ARCKHÉ GOV 2027](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/es/)
+[![ARCKHÉ GOV 2027](https://linnoff88-dev.github.io/arckhe-gov/guia/)](https://linnoff88-dev.github.io/arckhe-gov/guia/es/)
 
 ## Qué es
 
@@ -10,7 +10,7 @@ ARCKHÉ GOV es un programa de formación aplicada para gobiernos municipales. Ge
 
 ## 📖 Guía
 
-Landing + camino completo: **https://linnoff88-dev.github.io/arckhe-arckhe-gov/arckhe-/guia/es/**
+Landing + camino completo: **https://linnoff88-dev.github.io/arckhe-gov/guia/es/**
 Área en ARCKHÉ Eventos: **https://eventos.ARCKHÉ AI/ARCKHÉ-gov/es/**
 
 ## El camino
