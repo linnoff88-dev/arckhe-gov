@@ -11,7 +11,7 @@ O ARCKHÉ AI GOV é um programa de formação aplicada para prefeituras. Gestore
 ## 📖 Guia
 
 Landing + caminho completo: **https://linnoff88-dev.github.io/arckhe-gov/guia/**
-Área no ARCKHÉ AI Eventos: **https://linnoff88-dev.github.io/arckhe-gov/arckhe-gov/**
+Área no ARCKHÉ AI Eventos: **https://linnoff88-dev.github.io/arckhe-gov/**
 
 ## O caminho
 
