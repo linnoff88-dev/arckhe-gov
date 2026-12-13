@@ -12,6 +12,6 @@ Medir pouco e sempre. Cada indicador tem quem mede e quando.
 | Satisfação de servidores e cidadãos | Pergunta curta de 1 a 5 + comentário | Na entrega e 90 dias após |
 | Soluções sustentadas | Solução ainda em uso, com mantenedor | 6 e 12 meses após |
 
-O último é o mais importante: **quantas soluções continuam vivas** sem depender do INEMA.
+O último é o mais importante: **quantas soluções continuam vivas** sem depender do ARCKHÉ AI.
 
 Para os pilotos, registrar também: horas de acompanhamento por município, custo por servidor e por processo, e restrições legais, técnicas e operacionais encontradas.

@@ -1,32 +1,33 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>INEMA GOV 2027 — formación y método para gobiernos municipales</title>
-<meta name="description" content="INEMA GOV 2027: el gobierno municipal forma a su propio equipo y, en 90 días, entrega una solución interna y otra para el ciudadano. Dos charlas, tres meses, diez rutas con cursos abiertos y un kit de plantillas.">
-<meta property="og:image" content="https://inematds.github.io/inema-gov/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/inema-gov/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/inema-gov/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/inema-gov/guia/es/">
+<title>ARCKHÉ AI GOV 2027 — formación y método para gobiernos municipales</title>
+<meta name="description" content="ARCKHÉ AI GOV 2027: el gobierno municipal forma a su propio equipo y, en 90 días, entrega una solución interna y otra para el ciudadano. Dos charlas, tres meses, diez rutas con cursos abiertos y un kit de plantillas.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-gov/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-gov/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-gov/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-gov/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light .btn{background:#FACC15}
+  body.light .btn{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -42,7 +43,7 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
   nav .links{margin-left:auto;display:flex;align-items:center;gap:18px;font-size:.92rem}
@@ -51,7 +52,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:900px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -80,13 +81,13 @@
   .card li{margin:.25em 0}
   .card .gap{display:block;margin-top:.7em;font-size:.86rem;color:var(--txt);border-left:3px solid var(--amb);padding-left:.6em}
   .num{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:8px;background:rgba(250,204,21,.14);color:var(--amb);font-family:Sora;font-weight:800;font-size:.9rem;margin-bottom:.7em}
-  body.light .num{background:#FEF9C3}
+  body.light .num{background:#6C67BD}
   .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 28px}
   .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
   .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.05rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.05rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .step ul{margin:.3em 0 0;padding-left:1.1em;color:var(--mut)}
@@ -109,12 +110,10 @@
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">🏛️</span> INEMA GOV</a>
+  <a class="brand" href="#top"><span class="emoji">🏛️</span> ARCKHÉ AI GOV</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <div class="links">
     <a class="sec" href="#caminho">Camino</a>
@@ -123,7 +122,7 @@
     <a class="sec" href="#pilotos">Pilotos</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/inema-gov" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-gov" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -131,7 +130,7 @@
   <div class="glow"></div>
   <div class="wrap">
     <div>
-      <span class="chip">INEMA GOV 2027 · gobiernos municipales</span>
+      <span class="chip">ARCKHÉ AI GOV 2027 · gobiernos municipales</span>
       <h1>El municipio que <span class="amb">aprende</span> transforma lo que ya hace.</h1>
       <p class="lead">En 90 días, el equipo del gobierno municipal se forma, mejora un proceso interno y entrega una solución sencilla para el ciudadano.</p>
       <div class="cta">
@@ -139,13 +138,13 @@
         <a class="btn ghost" href="#trilhas">Ver la formación</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="INEMA GOV 2027 — el municipio que aprende: formación y método para gobiernos municipales"></figure>
+    <figure><img src="../assets/banner-es.jpg" alt="ARCKHÉ AI GOV 2027 — el municipio que aprende: formación y método para gobiernos municipales"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">En resumen</span>
-  <p>INEMA GOV es un programa de formación aplicada para gobiernos municipales. Gestores, servidores públicos y el equipo de TI aprenden a mapear procesos reales, simplificar la rutina y construir soluciones digitales pequeñas, usando inteligencia artificial con seguridad. En tres meses salen dos soluciones probadas: una para el trabajo interno y otra para el ciudadano. Aquí están el método, las rutas con cursos abiertos de INEMA, las plantillas para completar y el plan de los pilotos.</p>
+  <p>ARCKHÉ AI GOV es un programa de formación aplicada para gobiernos municipales. Gestores, servidores públicos y el equipo de TI aprenden a mapear procesos reales, simplificar la rutina y construir soluciones digitales pequeñas, usando inteligencia artificial con seguridad. En tres meses salen dos soluciones probadas: una para el trabajo interno y otra para el ciudadano. Aquí están el método, las rutas con cursos abiertos de ARCKHÉ AI, las plantillas para completar y el plan de los pilotos.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
@@ -188,8 +187,8 @@
 
   <div class="step"><div class="b">A</div><div>
     <h3>Charla A — liderazgo (4 h)</h3>
-    <p>El municipio en la era de la IA · cómo transformar la gestión · el método INEMA GOV · movilización.</p>
-    <span class="out">Resultado: apoyo formal, responsables designados y problemas preseleccionados. <a href="https://github.com/inematds/inema-gov/blob/main/kit/00-termo-patrocinio.md">Acta de patrocinio</a> (en portugués)</span>
+    <p>El municipio en la era de la IA · cómo transformar la gestión · el método ARCKHÉ AI GOV · movilización.</p>
+    <span class="out">Resultado: apoyo formal, responsables designados y problemas preseleccionados. <a href="https://github.com/linnoff88-dev/arckhe-gov/blob/main/kit/00-termo-patrocinio.md">Acta de patrocinio</a> (en portugués)</span>
   </div></div>
 
   <div class="step"><div class="b">B</div><div>
@@ -247,54 +246,54 @@
 
 <section id="trilhas"><div class="wrap">
   <span class="chip">Formación</span>
-  <h2>Diez rutas. La mayoría ya tiene curso abierto en INEMA.</h2>
+  <h2>Diez rutas. La mayoría ya tiene curso abierto en ARCKHÉ AI.</h2>
   <p class="sub">El corazón son las rutas 3 y 4: mapear y mejorar procesos. Donde aún no existe un curso para el sector público, dice "brecha": ahí entran los cursos nuevos y los pilotos.</p>
   <div class="grid g2">
     <div class="card"><h3>1 · IA en el servicio público</h3><p>Fundamentos, aplicaciones y límites. Todos los públicos.</p><ul>
-      <li><a href="https://inematds.github.io/do-chat-ao-agente-v72/es/">Del chat al agente · visión general</a></li>
-      <li><a href="https://inematds.github.io/curso-agente-sob-controle/es/">Agente bajo control v6.2</a></li>
-      <li><a href="https://inematds.github.io/letramento-ia-eua/guia/es/">Alfabetización en IA en EE. UU.: qué hace el gobierno</a></li></ul>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/do-chat-ao-agente-v72/es/">Del chat al agente · visión general</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/curso-agente-sob-controle/es/">Agente bajo control v6.2</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/guia/es/">Alfabetización en IA en EE. UU.: qué hace el gobierno</a></li></ul>
       <span class="gap">Brecha: ejemplos y límites del municipio brasileño.</span></div>
     <div class="card"><h3>2 · Gestión de la transformación</h3><p>Liderazgo, prioridades e indicadores.</p><ul>
-      <li><a href="https://inematds.github.io/gestao-ia-base-v72/es/">Gestión de IA 2027 · Base</a></li>
-      <li><a href="https://inematds.github.io/gestao-ia-pessoas-v72/es/">Gestión de IA 2027 · Personas</a></li>
-      <li><a href="https://inematds.github.io/segunda-opiniao/es/">Segunda Opinión — IA para gestores</a></li></ul>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/gestao-ia-base-v72/es/">Gestión de IA 2027 · Base</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/gestao-ia-pessoas-v72/es/">Gestión de IA 2027 · Personas</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/segunda-opiniao/es/">Segunda Opinión — IA para gestores</a></li></ul>
       <span class="gap">Brecha: la charla A en formato de clase.</span></div>
     <div class="card"><h3>3 · Mapeo de procesos</h3><p>Entrevistas, flujos, cuellos de botella y reglas.</p><ul>
-      <li><a href="https://inematds.github.io/gestao-ia-processos-v72/es/">Gestión de IA 2027 · Procesos</a></li>
-      <li><a href="https://inematds.github.io/pffia/es/">Arquitecto de Trabajo con IA</a></li>
-      <li><a href="https://inematds.github.io/gestoria/guia/es/">Gestoria — laboratorio de procesos</a></li></ul></div>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/gestao-ia-processos-v72/es/">Gestión de IA 2027 · Procesos</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/pffia/es/">Arquitecto de Trabajo con IA</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/guia/es/">Gestoria — laboratorio de procesos</a></li></ul></div>
     <div class="card"><h3>4 · Rediseño del trabajo</h3><p>Simplificar, estandarizar y eliminar etapas.</p><ul>
-      <li><a href="https://inematds.github.io/crie-seu-metodo-v72/es/">Crea tu método</a></li>
-      <li><a href="https://inematds.github.io/gestao-ia-processos-v72/es/">Gestión de IA 2027 · Procesos</a></li></ul>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/crie-seu-metodo-v72/es/">Crea tu método</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/gestao-ia-processos-v72/es/">Gestión de IA 2027 · Procesos</a></li></ul>
       <span class="gap">Brecha: casos municipales de rediseño — salen de los pilotos.</span></div>
     <div class="card"><h3>5 · IA en la rutina administrativa</h3><p>Documentos, investigaciones, hojas de cálculo e informes.</p><ul>
-      <li><a href="https://inematds.github.io/oswork-v62/es/">OSWork v6.2</a></li>
-      <li><a href="https://inematds.github.io/do-chat-ao-agente-terminal-v72/es/">Del chat al agente · terminal</a></li></ul>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/oswork-v62/es/">OSWork v6.2</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/do-chat-ao-agente-terminal-v72/es/">Del chat al agente · terminal</a></li></ul>
       <span class="gap">Brecha: la misma rutina solo en el navegador, sin terminal.</span></div>
     <div class="card"><h3>6 · Automatización y agentes</h3><p>Rutinas, supervisión e integraciones.</p><ul>
-      <li><a href="https://inematds.github.io/gestao-ia-agentes-v72/es/">Gestión de IA 2027 · Agentes</a></li>
-      <li><a href="https://inematds.github.io/curso-7pa/es/">Gestión de Agentes — los 7 principios</a></li>
-      <li><a href="https://inematds.github.io/do-chat-ao-agente-filas-v72/es/">Del chat al agente · colas</a></li>
-      <li><a href="https://inematds.github.io/criaagentes/guia/es/">criaagentes — un agente de atención que nunca inventa</a></li></ul></div>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/gestao-ia-agentes-v72/es/">Gestión de IA 2027 · Agentes</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/curso-7pa/es/">Gestión de Agentes — los 7 principios</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/do-chat-ao-agente-filas-v72/es/">Del chat al agente · colas</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/guia/es/">criaagentes — un agente de atención que nunca inventa</a></li></ul></div>
     <div class="card"><h3>7 · Creación rápida de sistemas</h3><p>Prototipos y pruebas.</p><ul>
-      <li><a href="https://inematds.github.io/vibe-coding/es/">Vibe Coding en la Práctica</a></li>
-      <li><a href="https://inematds.github.io/oswork-quick/es/">OSWork Quick — de la terminal a la página en línea</a></li>
-      <li><a href="https://inematds.github.io/agentic-app/guia/es/">agentic-app — aprobación y política probada</a></li>
-      <li><a href="https://inematds.github.io/sanmartin/es/">San Martín — rediseño de sitio municipal</a></li></ul></div>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/vibe-coding/es/">Vibe Coding en la Práctica</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/oswork-quick/es/">OSWork Quick — de la terminal a la página en línea</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/guia/es/">agentic-app — aprobación y política probada</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/sanmartin/es/">San Martín — rediseño de sitio municipal</a></li></ul></div>
     <div class="card"><h3>8 · Sistemas y datos existentes</h3><p>ERP, APIs, interoperabilidad y padrones.</p><ul>
-      <li><a href="https://inematds.github.io/FDB/es/">Fundamentos de Bases de Datos</a></li>
-      <li><a href="https://inematds.github.io/engdadosai">Ingeniería de Datos con IA</a> (en portugués)</li></ul>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/FDB/es/">Fundamentos de Bases de Datos</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/engdadosai">Ingeniería de Datos con IA</a> (en portugués)</li></ul>
       <span class="gap">Brecha principal: integración con los sistemas que el municipio ya usa.</span></div>
     <div class="card"><h3>9 · Seguridad y gobernanza</h3><p>LGPD (ley brasileña de protección de datos), auditoría, accesos y riesgos.</p><ul>
-      <li><a href="https://inematds.github.io/gestao-ia-governanca-v72/es/">Gestión de IA 2027 · Gobernar, medir y evolucionar</a></li>
-      <li><a href="https://inematds.github.io/loop-r-eng-seguranca-v72/es/">LOOP-R Ingeniería 4 · Seguridad</a></li>
-      <li><a href="https://inematds.github.io/triade-letal/guia/es/">Tríada Letal — checklist de filtración</a></li></ul>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/gestao-ia-governanca-v72/es/">Gestión de IA 2027 · Gobernar, medir y evolucionar</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/loop-r-eng-seguranca-v72/es/">LOOP-R Ingeniería 4 · Seguridad</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/guia/es/">Tríada Letal — checklist de filtración</a></li></ul>
       <span class="gap">Brecha: LGPD y Ley 14.133/2021 (contrataciones públicas) en la práctica del municipio.</span></div>
     <div class="card"><h3>10 · Mejora continua</h3><p>Indicadores, evaluación y LOOP-R.</p><ul>
-      <li><a href="https://inematds.github.io/loop-r-eng-base-v72/es/">LOOP-R Ingeniería 0 · Base</a></li>
-      <li><a href="https://inematds.github.io/iacultivada-v72/es/">IA Cultivada</a></li>
-      <li><a href="https://inematds.github.io/curso-rsi/es/">RSI v6.2 — ciclos de mejora</a></li></ul></div>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/loop-r-eng-base-v72/es/">LOOP-R Ingeniería 0 · Base</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/iacultivada-v72/es/">IA Cultivada</a></li>
+      <li><a href="https://linnoff88-dev.github.io/arckhe-gov/curso-rsi/es/">RSI v6.2 — ciclos de mejora</a></li></ul></div>
   </div>
 </div></section>
 
@@ -325,14 +324,14 @@
   <h2>Ocho plantillas para copiar y completar.</h2>
   <p class="sub">Texto simple, para imprimir o pegar en un documento del gobierno municipal. Los pilotos ajustarán cada una. Los documentos del kit están en portugués.</p>
   <div class="grid g4">
-    <a class="card" href="https://github.com/inematds/inema-gov/blob/main/kit/00-termo-patrocinio.md"><h3>00 · Acta de patrocinio</h3><p>Responsables, secretarías y tiempo autorizado.</p></a>
-    <a class="card" href="https://github.com/inematds/inema-gov/blob/main/kit/01-diagnostico-maturidade.md"><h3>01 · Diagnóstico de madurez</h3><p>12 preguntas de 0 a 3 para elegir por dónde empezar.</p></a>
-    <a class="card" href="https://github.com/inematds/inema-gov/blob/main/kit/02-ficha-mapeamento-processo.md"><h3>02 · Ficha de proceso</h3><p>Cómo ocurre el trabajo hoy y dónde se traba.</p></a>
-    <a class="card" href="https://github.com/inematds/inema-gov/blob/main/kit/03-criterios-selecao-projetos.md"><h3>03 · Selección de proyectos</h3><p>Filtro y puntuación para elegir los dos.</p></a>
-    <a class="card" href="https://github.com/inematds/inema-gov/blob/main/kit/04-criterios-aceite.md"><h3>04 · Criterios de aceptación</h3><p>"Listo cuando", escrito antes de construir.</p></a>
-    <a class="card" href="https://github.com/inematds/inema-gov/blob/main/kit/05-checklist-lgpd-seguranca.md"><h3>05 · LGPD y seguridad</h3><p>Datos, acceso, supervisión y publicación.</p></a>
-    <a class="card" href="https://github.com/inematds/inema-gov/blob/main/kit/06-documento-continuidade.md"><h3>06 · Continuidad</h3><p>Responsable de mantenimiento, accesos, soporte y límites.</p></a>
-    <a class="card" href="https://github.com/inematds/inema-gov/blob/main/kit/07-ficha-biblioteca.md"><h3>07 · Biblioteca</h3><p>Para que otro municipio lo reutilice.</p></a>
+    <a class="card" href="https://github.com/linnoff88-dev/arckhe-gov/blob/main/kit/00-termo-patrocinio.md"><h3>00 · Acta de patrocinio</h3><p>Responsables, secretarías y tiempo autorizado.</p></a>
+    <a class="card" href="https://github.com/linnoff88-dev/arckhe-gov/blob/main/kit/01-diagnostico-maturidade.md"><h3>01 · Diagnóstico de madurez</h3><p>12 preguntas de 0 a 3 para elegir por dónde empezar.</p></a>
+    <a class="card" href="https://github.com/linnoff88-dev/arckhe-gov/blob/main/kit/02-ficha-mapeamento-processo.md"><h3>02 · Ficha de proceso</h3><p>Cómo ocurre el trabajo hoy y dónde se traba.</p></a>
+    <a class="card" href="https://github.com/linnoff88-dev/arckhe-gov/blob/main/kit/03-criterios-selecao-projetos.md"><h3>03 · Selección de proyectos</h3><p>Filtro y puntuación para elegir los dos.</p></a>
+    <a class="card" href="https://github.com/linnoff88-dev/arckhe-gov/blob/main/kit/04-criterios-aceite.md"><h3>04 · Criterios de aceptación</h3><p>"Listo cuando", escrito antes de construir.</p></a>
+    <a class="card" href="https://github.com/linnoff88-dev/arckhe-gov/blob/main/kit/05-checklist-lgpd-seguranca.md"><h3>05 · LGPD y seguridad</h3><p>Datos, acceso, supervisión y publicación.</p></a>
+    <a class="card" href="https://github.com/linnoff88-dev/arckhe-gov/blob/main/kit/06-documento-continuidade.md"><h3>06 · Continuidad</h3><p>Responsable de mantenimiento, accesos, soporte y límites.</p></a>
+    <a class="card" href="https://github.com/linnoff88-dev/arckhe-gov/blob/main/kit/07-ficha-biblioteca.md"><h3>07 · Biblioteca</h3><p>Para que otro municipio lo reutilice.</p></a>
   </div>
   <p class="note">Regla de la biblioteca: compartir método y artefactos autorizados, nunca datos municipales o personales sin base legal y controles. Este material organiza puntos de atención y no sustituye el análisis de la asesoría jurídica de cada municipio.</p>
 </div></section>
@@ -346,16 +345,16 @@
   <div class="phase"><div class="tag">P5–P6</div><div class="d"><strong>Mes 2 · solución interna</strong><span>Pedidos de mantenimiento urbano y solicitudes de RR. HH., como soluciones de referencia.</span></div></div>
   <div class="phase"><div class="tag">P7–P8</div><div class="d"><strong>Mes 3 · solución para el ciudadano</strong><span>Registro y seguimiento de solicitudes; calendario de recolección y consulta de servicios.</span></div></div>
   <div class="phase"><div class="tag">P9–P10</div><div class="d"><strong>Del mes 4 al 12</strong><span>Formación de multiplicadores y biblioteca compartida con las primeras soluciones.</span></div></div>
-  <p class="note">Plan completo, con el "listo cuando" de cada piloto: <a href="https://github.com/inematds/inema-gov/blob/main/pilotos/README.md">pilotos/README.md</a> (en portugués). Método en detalle: <a href="https://github.com/inematds/inema-gov/tree/main/metodo">metodo/</a> (en portugués).</p>
+  <p class="note">Plan completo, con el "listo cuando" de cada piloto: <a href="https://github.com/linnoff88-dev/arckhe-gov/blob/main/pilotos/README.md">pilotos/README.md</a> (en portugués). Método en detalle: <a href="https://github.com/linnoff88-dev/arckhe-gov/tree/main/metodo">metodo/</a> (en portugués).</p>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">Formación aplicada</div><div class="pill">Gestión pública</div><div class="pill">IA con seguridad</div>
-    <p style="margin-top:18px">INEMA GOV 2027 · documento de concepción, metas sujetas a validación en los pilotos ·
-      <a href="https://github.com/inematds/inema-gov">inematds/inema-gov</a> ·
-      <a href="https://eventos.inema.pro/inema-gov/es/">eventos.inema.pro/inema-gov</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+    <p style="margin-top:18px">ARCKHÉ AI GOV 2027 · documento de concepción, metas sujetas a validación en los pilotos ·
+      <a href="https://github.com/linnoff88-dev/arckhe-gov">linnoff88-dev/inema-gov</a> ·
+      <a href="https://eventos.arckhe.pro/inema-gov/es/">eventos.arckhe.pro/inema-gov</a> ·
+      <a href="https://arckhe">ARCKHÉ AI</a></p>
   </div>
 </footer>
 
