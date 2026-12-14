@@ -1,6 +1,6 @@
-# CLAUDE.md — inema-gov
+# CLAUDE.md — arckhe-gov
 
-ARCKHÉ AI GOV 2027: método e formação para prefeituras. Repo público `linnoff88-dev/inema-gov`, guia em `guia/` (PT + `guia/en/` + `guia/es/`), GitHub Pages da raiz.
+ARCKHÉ AI GOV 2027: método e formação para prefeituras. Repo público `linnoff88-dev/arckhe-gov`, guia em `guia/` (PT + `guia/en/` + `guia/es/`), GitHub Pages da raiz.
 
 - Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`.
 - Fonte do conteúdo: as propostas do Nei de 21/10/2026 (v1 "Prefeituras inteligentes" e v2 "3 meses para transformar, 12 meses para evoluir"). A v2 manda na estrutura do tempo (palestras + mês 1/2/3 + 12 meses); a v1 entra com públicos, 10 trilhas, laboratórios e governança.
